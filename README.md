@@ -1,6 +1,6 @@
 # QuillGrid Notebook
 
-**Status: Finished and publicly released on Google Play.**
+Status: Completed
 
 [Install QuillGrid Notebook on Google Play](https://play.google.com/store/apps/details?id=com.carterhowell.quillgridnotebook)
 
